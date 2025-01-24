@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: Our group decided to implement a Web API for a delivery service. The API offers a variety of functionalities for delivery companies to structure package tracking data for the consumption of consumers. This API follows the same type of functionality that general package tracking apps have. Namely, the data consists of location related messages, which are grouped under the specific package being delivered. Only the recipient of the package will be able to see the location messages of said package, the target destination of the package, as well as its estimated arrival time. For creating these location messages and new packages, the user needs to be an employee of a delivery company, so multiple different roles are needed. This API would be included in a package delivery app, so further functionalities it could include are, for example, instructions for package drop-off by the user, alternative delivery destination from the user, setting a preferred delivery time etc.
 
 ---
 
@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: The API permits delivery personnel to send updates on a package's location. The service contains a list of packages. Packages consist of user information (recipient) and package's location information (location messages). They also have information such as status, size/weight of the package ,delivery destination and an arrival time estimation. Each package has exactly one recipient and 0..n location messages. Location messages consist of the name of the location as well as a timestamp. Delivery personnel can create packages and write location messages to them, as well as update the status. Recipients can read these messages. A recipient has a profile, basic information and history of delivered packages, which includes the last n packages recieved.
 
 ---
 
