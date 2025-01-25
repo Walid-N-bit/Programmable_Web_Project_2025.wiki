@@ -61,6 +61,7 @@ A really short version of an overview for the RESTful Web API could be:
 ---
 
 :pencil2: Gig work service Web API
+
 Offers the means to create and search for postings related to gig work. This API could function as part of a delivery service ecosystem where registered users can post gig work opportunities and others can select to fulfil those jobs.
 The API would manage user registration, authentication and logins. Only registered users could create or respond to job postings.
 It will have functionalities to search and filter through available postings based on selected criteria. It would keep track of each posting’s status, also further functionalities it could include are, for example, instructions for package drop-off by the user, alternative delivery destination from the user, setting a preferred time etc.
