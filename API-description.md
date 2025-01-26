@@ -142,7 +142,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: One API that resembles the one in this project is the Uber API, which is a RESTful API. This means that the API is designed to allow you to get, create, update, & delete objects with the HTTP verbs GET, POST, PUT, PATCH, & DELETE. 
+A client that uses this API is Uber Eats, which offers features for: registration and authentication, creating and searching postings, status tracking. 
 
 ---
 
