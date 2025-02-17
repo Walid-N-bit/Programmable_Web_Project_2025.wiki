@@ -77,14 +77,58 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2:
+The group decided to do the database implementation with Django. Since Django implicitly handles ids for each datamodel, those are not included in the tables below.
+The database is constructed of three tables:
+Customer - Represents the customer in a gig work app. Includes information on the Customer part.
+Employee - Represents employees available for gig work completion. Includes their contact information.
+Gig - The work in progress. Contains necessary information for completion.
+Posting - A gig work posting available for employees.
 
+Customer table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|first_name|string|max_length=50|Customer's first name||| 
+|last_name|string|max_length=50|Customer's last name||| 
+|email|string||Customer's email address|unique||
+|phone_number|string|max_length=15|Customer's phone number|||
+|address|string||Customer's address|||
+
+Employee table:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|first_name|string|max_length=50|Customer's first name||| 
+|last_name|string|max_length=50|Customer's last name||| 
+|email|string||Customer's email address|unique||
+|phone_number|string|max_length=15|Customer's phone number|||
+
+Gig table:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|title|string|max_length=100|Title for gig work||| 
+|description|string||Description for the gig work||| 
+|customer|int||The customer of a gig work||ForeignKey Customer.id|
+|employee|int||Employee responsible for completing the gig work||ForeignKey Employee.id|
+|start_date|datetime||Work start timestamp|||
+|end_date|datetime||Work end timestamp|nullable=True||
+|price|float|max_digits=10, decimal_places=2|Price of the gig|||
+|status|string|choices=["pending", "in_progress", "completed"]|The status of the gig|||
+|posting|int||The posting related to the gig||ForeignKey Posting.id|
+
+Posting
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|title|string|max_length=100|Title for gig work||| 
+|description|string||Description for the gig work||| 
+|customer|int||The customer of a gig work||ForeignKey Customer.id|
+|created_at|datetime||Timestamp for posting creation|||
+|expires_at|datetime||Timestamp of posting expiration if not accepted|||
+|price|float|max_digits=10, decimal_places=2|Price of the gig|||
+|status|string|choices=["pending", "in_progress", "completed"]|The status of the gig||| #This is not currently included, but should be!
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
