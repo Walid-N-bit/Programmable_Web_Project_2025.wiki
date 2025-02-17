@@ -172,7 +172,8 @@ Posting
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.\\ 
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.\
+\
 Only part where AI was used was the populatedb.py and tests.py files that populate the database.\
 For this, we used GitHub Copilot. Prompt that was used was: "Create tests covering all models implemented in models.py"\
 After Copilot had created the tests, some modifications had to be made to cover more variation in class attributes.
