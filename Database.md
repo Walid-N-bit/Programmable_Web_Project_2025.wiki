@@ -78,12 +78,12 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2:
-The group decided to do the database implementation with Django. Since Django implicitly handles ids for each datamodel, those are not included in the tables below.
-The database is constructed of three tables:
-Customer - Represents the customer in a gig work app. Includes information on the Customer part.
-Employee - Represents employees available for gig work completion. Includes their contact information.
-Gig - The work in progress. Contains necessary information for completion.
-Posting - A gig work posting available for employees.
+The group decided to do the database implementation with Django. Since Django implicitly handles ids for each datamodel, those are not included in the tables below.\
+The database is constructed of three tables:\
+Customer - Represents the customer in a gig work app. Includes information on the Customer part.\
+Employee - Represents employees available for gig work completion. Includes their contact information.\
+Gig - The work in progress. Contains necessary information for completion.\
+Posting - A gig work posting available for employees.\
 
 Customer table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
