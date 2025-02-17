@@ -62,9 +62,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: Gig work service Web API
 
-Offers the means to create and search for postings related to gig work. This API could function as part of a delivery service ecosystem where registered users can post gig work opportunities and others can select to fulfil those jobs.
-The API would manage user registration, authentication and logins. Only registered users could create or respond to job postings.
-It will have functionalities to search and filter through available postings based on selected criteria. It would keep track of each posting’s status, also further functionalities it could include are, for example, instructions for package drop-off by the user, alternative delivery destination from the user, setting a preferred time etc.
+Gig work is any kind of temporary job that involves specific tasks done for a pre-agreed upon pay. This API offers the means to create and search for postings related to gig work. It could function as part of a delivery service ecosystem where registered users can post gig work opportunities and others can select to fulfil those jobs.
+The API would manage user registration and authorization. Only registered users could create or respond to job postings.
+It will have functionalities to search and filter through available postings based on selected criteria. It would keep track of each posting’s status, also further functionalities it could include are, in the case of a delivery service for example, instructions for package drop-off by the user, alternative delivery destination from the user, setting a preferred time etc.
 
 ---
 
@@ -96,7 +96,7 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: The API allows users to create postings for delivery gig jobs. a posting contains information for the pick-up and drop locations, monetary compensation and travel distance. they also have information about the size/weight of the package and an arrival time estimation.
 Postings are grouped into lists based on location (city, province…), users are automatically provided search results for postings within proximity but may view results for further locations. 
 
-![Diagram for the API's main concepts](https://github.com/user-attachments/assets/c5bae2df-38c5-41f8-ae3b-32501cdf8f1d)
+![Diagram for the API's main concepts](https://github.com/user-attachments/assets/546c2ee7-d72d-4efd-a300-dc009bf81bd8)
 
 
 ---
@@ -115,13 +115,20 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: Mobile app client:
+:pencil2: 
+
+Mobile app client:
+
 Users could connect to the delivery service API using a phone app and make use of the available functionalities. 
 When the user opens the app for the first time, they will need to either register or login to an existing account. The API handles authentication.
 The app will make HTTP calls to the web API to retrieve gig job postings. The app provides search tools to filter by location, compensation, package size… etc
+
 Users can make new postings; the app sends to the API that in turn adds the posting to existing lists on the database. 
 The app constantly updates the job status via the API.
 
+Banking service: 
+
+The API can be connected to a banking or online payment systems (PayPal for example) to allow monetary transactions between job providers and workers using an application that contains these features. 
 
 
 ## Related work
@@ -142,8 +149,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: One API that resembles the one in this project is the Uber API, which is a RESTful API. This means that the API is designed to allow you to get, create, update, & delete objects with the HTTP verbs GET, POST, PUT, PATCH, & DELETE. 
-A client that uses this API is Uber Eats, which offers features for: registration and authentication, creating and searching postings, status tracking. 
+:pencil2: some APIs that resembles the one in this project are the APIs used by Uber, which are RESTful APIs. This means that the API is designed to allow you to get, create, update, & delete objects with the HTTP verbs GET, POST, PUT, PATCH, & DELETE. 
+A client that uses such APIs is Uber Eats, which offers features for: registration and authentication, creating and searching postings, status tracking. 
 
 ---
 
