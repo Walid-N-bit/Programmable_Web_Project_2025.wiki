@@ -232,7 +232,12 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: TokenAuthentication was used for all ViiewSets, which is a simple token-based HTTP token Authentication scheme. In order for clients to authenticate, the Authorization HTTP header must include a token (Authorization: Token <your-token-here>).
+
+All ViewSets require authentication to view and edit except in one case, which is creating a new instance in UserViewSet, where the client does not need authentication and upon completing the request would receive a token key associated with the new User. 
+
+The rationale behind this is that clients can not interact with the API without a token key, therefore the creation of a new user is the means to provide them with the necessary credentials. 
+
 
 ---
 
