@@ -56,7 +56,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
+|UserViewSet       |'/users/', '/users/filter_users/'              | API endpoint to view and edit users                     | GET, POST, PUT, DELETE                     | yes            |
 |Resource Name 2       |              |                      |                      |             |
 
 ---
