@@ -56,8 +56,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|UserViewSet       |'/users/', '/users/filter_users/'              | API endpoint to view and edit users                     | GET, POST, PUT, DELETE                     | yes            |
-|Resource Name 2       |              |                      |                      |             |
+|UserViewSet       |'/users/', '/users/filter_users/', '/users/new_user/'            | API endpoint to view and edit users                     | GET, POST, PUT, DELETE                     | yes            |
+|GigViewSet      |'/gigs/','/gigs/filter_gigs/'             | API endpoint to view and edit gigs    | GET, POST, PUT, DELETE       |      yes       |
+|PostingViewSet      |'/postings/','/postings/filter_postings/'             | API endpoint to view and edit postings| GET, POST, PUT, DELETE       |      yes       |
 
 ---
 
