@@ -165,7 +165,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 |gigwork/api/users/|GET| get a list of all users|
 |gigwork/api/users/1|GET|get user info with id=1|
 |gigwork/api/users/1|PUT|update user with id=1|
-|gigwork/api/users/|POST| add new user|
+|gigwork/api/users/new_user/|POST| add new user|
 |gigwork/api/users/1|DELETE| remove user with id=1|
 |gigwork/api/users/filter_users/|GET| get a list of users filtered by query parameters|
 
