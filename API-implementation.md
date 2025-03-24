@@ -156,11 +156,18 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 <strong>Addressability</strong>: Each ViewSet (resource) is interactable with a unique URI. For example UserViewSet has 'gigwork/api/users/'.
 
+<strong>Statelessness</strong>: the API does not store any information related to previous client requests and thus treats every request as independent.
+
 <strong>Uniform interface</strong>: ViewSets are interactable with the same well defined methods.
 
 |  URI | HTTP method | Description    |
 |:------------:|:--------------------:|:--------------------:|
 |gigwork/api/users/|GET| get a list of all users|
+|gigwork/api/users/1|GET|get user info with id=1|
+|gigwork/api/users/1|PUT|update user with id=1|
+|gigwork/api/users/|POST| add new user|
+|gigwork/api/users/1|DELETE| remove user with id=1|
+|gigwork/api/users/filter_users/|GET| get a list of users filtered by query parameters|
 
 ---
 
