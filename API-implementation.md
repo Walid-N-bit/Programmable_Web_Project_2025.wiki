@@ -152,7 +152,15 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: GigWork API meets the following REST principles:
+
+<strong>Addressability</strong>: Each ViewSet (resource) is interactable with a unique URI. For example UserViewSet has 'gigwork/api/users/'.
+
+<strong>Uniform interface</strong>: ViewSets are interactable with the same well defined methods.
+
+|  URI | HTTP method | Description    |
+|:------------:|:--------------------:|:--------------------:|
+|gigwork/api/users/|GET| get a list of all users|
 
 ---
 
@@ -232,7 +240,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: TokenAuthentication was used for all ViiewSets, which is a simple token-based HTTP token Authentication scheme. In order for clients to authenticate, the Authorization HTTP header must include a token (Authorization: Token <your-token-here>).
+:pencil2: TokenAuthentication was used for all ViewSets, which is a simple token-based HTTP token Authentication scheme. In order for clients to authenticate, the Authorization HTTP header must include a token (Authorization: Token <your-token-here>).
 
 All ViewSets require authentication to view and edit except in one case, which is creating a new instance in UserViewSet, where the client does not need authentication and upon completing the request would receive a token key associated with the new User. 
 
@@ -252,9 +260,9 @@ The rationale behind this is that clients can not interact with the API without 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Atte Viertola| Data base implementation| 
+||Walid Nouicer| API implementation (ViewSets, URLs, Serializers, JSONSchemas), tests implementation| 
+||Abiola Ajibowu|| 
 |||| 
 
 
