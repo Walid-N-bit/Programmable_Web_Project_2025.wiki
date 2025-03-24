@@ -213,7 +213,11 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: JSON schemas were employed to validate incoming requests to ensure data adheres to the JSON format before storing in the database.
+
+Field type 'string' was used for fields containing text, it was also used for the fields 'phone_number' in the UserViewSet because there isn't a need to treat it as a number in the code.
+
+Field type 'number' was used for fields that require data used for calculations such as 'price' in Gig and Posting ViewSets.
 
 ---
 
