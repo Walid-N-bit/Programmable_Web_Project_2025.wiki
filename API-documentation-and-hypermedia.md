@@ -177,9 +177,12 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>'gigwork/api/docs/swagger/'
+:pencil2: <em>
 
-'gigwork/api/schema/'</em>
+'gigwork/api/docs/swagger/'
+
+'gigwork/api/schema/'
+</em>
 
 
 ---
