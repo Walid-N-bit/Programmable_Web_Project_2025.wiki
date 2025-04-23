@@ -139,9 +139,13 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>JSON was the chosen media type for our API because it is widely supported by all programming languages and frameworks, but more importantly because it is natively supported by DRF for serialization, rendering and parsing. 
+:pencil2: <em>
 
-Connectedness is achieved in our API by the use of Hypermedia via MasonBuilder. It provides controls embedded in JSON responses that allow clients to navigate between resources.</em>
+JSON was the chosen media type for our API because it is widely supported by all programming languages and frameworks, but more importantly because it is natively supported by DRF for serialization, rendering and parsing. 
+
+Connectedness is achieved in our API by the use of Hypermedia via MasonBuilder. It provides controls embedded in JSON responses that allow clients to navigate between resources.
+
+</em>
 
 
 ---
