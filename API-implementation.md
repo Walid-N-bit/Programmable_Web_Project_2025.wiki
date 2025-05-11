@@ -56,9 +56,13 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|UserViewSet       |'/users/', '/users/filter_users/', '/users/new_user/'            | API endpoint to view and edit users                     | GET, POST, PUT, DELETE                     | yes            |
-|GigViewSet      |'/gigs/','/gigs/filter_gigs/'             | API endpoint to view and edit gigs    | GET, POST, PUT, DELETE       |      yes       |
-|PostingViewSet      |'/postings/','/postings/filter_postings/'             | API endpoint to view and edit postings| GET, POST, PUT, DELETE       |      yes       |
+| User collection      |'/gigwork/api/users/'| access list of users and add new users| GET, POST        | yes |
+| One single User      |'/gigwork/api/users/{id}/'| access, edit, or delete info of one specified user| GET, PUT, DELETE | yes |
+| Posting collection   |'/gigwork/api/postings/'  | access list of postings and add new posting| GET, POST | yes |
+| One single Posting   |'/gigwork/api/postings/{id}/'| access, edit, or delete one specified posting | GET, PUT, DELETE | yes |
+| Gigs collection      |'/gigwork/api/gigs/'  | access list of gigs and add new gig | GET, POST | yes |
+| One single Gig       |'/gigwork/api/gigs/{id}/'| access, edit, or delete one specified gig | GET, PUT, DELETE | yes |
+
 
 ---
 
@@ -154,21 +158,15 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: GigWork API meets the following REST principles:
 
-<strong>Addressability</strong>: Each ViewSet (resource) is interactable with a unique URI. For example UserViewSet has 'gigwork/api/users/'.
+<strong>Addressability</strong>: Each resource is interactable with a unique URI. For example User collection can be viewed and added to through 'gigwork/api/users/' using GET and POST methods respectively.
 
 <strong>Statelessness</strong>: the API does not store any information related to previous client requests and thus treats every request as independent.
 
-<strong>Uniform interface</strong>: ViewSets are interactable with the same well defined methods.
-
-|  URI | HTTP method | Description    |
-|:------------:|:--------------------:|:--------------------:|
-|gigwork/api/users/|GET| get a list of all users|
-|gigwork/api/users/1|GET|get user info with id=1|
-|gigwork/api/users/1|PUT|update user with id=1|
-|gigwork/api/users/new_user/|POST| add new user|
-|gigwork/api/users/1|DELETE| remove user with id=1|
-|gigwork/api/users/filter_users/|GET| get a list of users filtered by query parameters|
-
+<strong>Uniform interface</strong>: the API uses standard HTTP request methods GET, POST, PUT, DELETE for interacting with its resources. It also uses JSON format for its responses.\
+Example: GET /gigwork/users/ -> returns a list of all users.\
+         POST /gigwork/postings/ -> creates a new posting.\
+         DELETE /GIGWORK/GIGS/42/ -> removes gig with id=42.\
+         
 ---
 
 ## Extras
@@ -234,7 +232,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Caching is implemented in the API using Django's method_decorator in combination with cach_page which allows to set the duration of the cache, and vary_on_headers decorator to create separate caches for different users. 
 
 ---
 
