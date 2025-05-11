@@ -63,7 +63,24 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2:\
+The application is a Command Line Interface Client used to communicate with the gigwork API and interact with its resources(collections and single instances of User, Postings, and Gigs). Through this client, a user may create a user account, then create and access postings for gig work, or take on fulfilling gigs offered through postings by other users. Authentication token file is created when creating a new user account and then used by the client to perform its various functionalities throughout the session.\
+<strong>Positional Arguments:</strong>
+* `host`: the API's host address.
+* `resource`: name of the collection resource (users, postings, gigs).
+* `action`: Operation used on the resource (list, retrieve, create, update, delete, filter).
+
+<strong>Optional Arguments:</strong>
+* `--pk`: Primary Key (id) of instance resource.
+* `--data`: Data to be used in create or update actions.
+* `--json`: Include to print in JSON format.
+* `--ca`: CA certificate file.
+
+The client supports the following HTTP requests:
+* `GET`: for `list`, `retrieve`, `filter `operations.
+* `POST`: for `create` operation.
+* `PUT`: for `update` operation.
+* `DELETE`: for `delete` operation.
 
 ---
 
