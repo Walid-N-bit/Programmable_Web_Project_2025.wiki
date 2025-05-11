@@ -94,7 +94,7 @@ User table:
 |phone_number|string|max_length=15|Customer's phone number|||
 |address|string||Customer's address|||
 
-Posting
+Posting table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
