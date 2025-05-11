@@ -62,9 +62,10 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: *Draw here your state machine diagram*
-![Untitled Diagram](https://github.com/user-attachments/assets/d331fc87-667e-4b09-b9ed-7da00740beaf)
+![API_state_diagram](https://github.com/user-attachments/assets/af62ed6e-df58-4f0a-a8ed-ea97666ba4ee)
 
 ---
+
 ## Hypermedia implementation 
 
 <details>
