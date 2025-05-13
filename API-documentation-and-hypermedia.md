@@ -207,6 +207,6 @@ For all resources you must cover:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
+|Schema generation, hypermedia integration,  state diagram, wiki documentation| Walid Nouicer| *work scattered throughout schedule, few hours  in total* | 
 |||| 
-|||| 
-|||| 
+
