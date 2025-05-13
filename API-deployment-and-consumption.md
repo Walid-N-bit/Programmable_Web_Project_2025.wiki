@@ -72,7 +72,6 @@ The application is a Command Line Interface Client used to communicate with the 
 
 <strong>Optional Arguments:</strong>
 * `--pk`: Primary Key (id) of instance resource.
-* `--data`: Data to be used in create or update actions.
 * `--json`: Include to print in JSON format.
 * `--ca`: CA certificate file.
 
@@ -102,6 +101,14 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
+
+The use cases of the client:
+* Create/Edit account: Users may create new accounts or change information for their existing ones.
+* Create/edit postings: Users may create new postings and edit them.
+* View Postings: Users may access available postings on the API.
+* Create/edit gigs: Users may create gigs related to certain postings
+
+![Untitled Diagram](https://github.com/user-attachments/assets/9006ecfc-28dd-45f4-af18-7cc6143264ec)
 
 ---
 
