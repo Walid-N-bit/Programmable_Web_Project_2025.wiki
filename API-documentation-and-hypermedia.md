@@ -206,7 +206,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|Schema generation, hypermedia integration,  state diagram, wiki documentation| Walid Nouicer| *work scattered throughout schedule, few hours  in total* | 
-|||| 
+||Atte Viertola|| 
+||Abiola Ajibowu||
+|Schema generation, hypermedia integration,  state diagram, wiki documentation| Walid Nouicer| *work scattered throughout schedule, few hours  in total* |  
 
