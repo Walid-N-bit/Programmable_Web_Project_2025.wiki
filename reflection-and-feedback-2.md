@@ -42,12 +42,12 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Student name
+##
 ---
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Atte Viertola
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+The API remained quite light while implementing new thing into it. Plan was to increase the amount of resources, but that never materialized. The API should be developed further to include more detailed information on the gigwork available. At the moment the information is quite barebones. For the auxilary service a proper event-driven model could be used for the stats collecting and that really should go through a message broker like RabbitMQ or Kafka. This was not done because of time running out.
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+The project would have started off really differently. The initial design would have been a lot grander and more comprehensive. So biggest difference in the implementation would definitely be more functionality through more resources.
 
 ---
 
@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The easiest parts of the project were of course the fundamentals, being the database models, and initial implementation. This might be because of my own schedule around this course, but this course taking two periods made it personally more difficult to me to build up on the things that I had learned after the basics.
 
 ---
 
