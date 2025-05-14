@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Walid Nouicer
 
 ---
 ## Future Work
@@ -67,7 +67,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: For the API, the program logic and behavior should be more sophisticated and account for all cases and changes made by clients to the database. Also there's room for much better services.\ 
+The client can be improved in several ways, a GUI would be much better for this type of API since it is aimed to be used by the average person who may not have experience using CLIs.  
 
 ---
 
@@ -87,7 +88,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: With the knowledge acquired during this course, I think the most important lesson I learned is the importance of planning. Having a broad idea of what the API does and what it is used for is a good start but not nearly enough to produce acceptable results. The reason being that RESTful APIs must adhere to certain standards which will reduces the developer's freedom in how to implement the API. Those standards must be taken into account during the planning and conceptualizing phase in order to not waste time iterating possible solutions or rebuilding entire parts of the project, which is a problem I found myself facing often.\
 
 ---
 
