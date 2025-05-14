@@ -264,14 +264,17 @@ The rationale behind this is that clients can not interact with the API without 
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+For the most part, LLM tools like DeepSeek were used very sparingly for syntax search and debugging.\
+With the exception of populatedb.py which has been re-generated from the older one after many modifications to the API's functionalities which required changes to the database models. The original script was provided to the AI tool with the new models and the prompt "edit populatebd according to the models".\
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Atte Viertola| Data base implementation| 
-||Walid Nouicer| API implementation (ViewSets, URLs, Serializers, JSONSchemas), tests implementation| 
-||Abiola Ajibowu|| 
+| Data base implementation | Atte Viertola || 
+| API implementation (ViewSets, URLs, Serializers, JSONSchemas), tests implementation, wiki documentation | Walid Nouicer || 
+|| Abiola Ajibowu || 
 |||| 
 
 
