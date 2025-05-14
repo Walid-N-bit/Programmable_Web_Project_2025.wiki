@@ -67,8 +67,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: For the API, the program logic and behavior should be more sophisticated and account for all cases and changes made by clients to the database. Also there's room for much better services.\ 
-The client can be improved in several ways, a GUI would be much better for this type of API since it is aimed to be used by the average person who may not have experience using CLIs.  
+:pencil2: For the API, the program logic and behavior should be more sophisticated and account for all cases and changes made by clients to the database. Also the addition of services that can handle money exchange and location data between users would be a great improvement. The project as it is now is very barebones and leaves much for users to edit manually, so making those tasks automatic is essential.\
+The client can be improved in a few ways, a GUI would be much better for this type of API since it is aimed to be used by the average person who may not have experience using CLIs.
 
 ---
 
@@ -109,7 +109,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The most difficult part of the project was debugging, which is probably due to the fact I was still learning many of the tools as I was using them to build the modules. Trying to keep track of every change and how every part of the project interacts with other parts can be overwhelming when too many changes are implemented in a short time (the problem I mentioned in the previous section).\
+And just so, the easiest parts were the ones where I already had a background and where the work was contained in a single module, for example building the client was much easier in comparison to the API's implementation. 
 
 ---
 
@@ -129,8 +130,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
-
+:pencil2: The exercises are a good part of the course and should remain, they provide a good way to learn through experience.\
+But in my opinion, the theoretical parts of the exercises can be confusing sometimes as they dive deep into exposition for too long. I understand this course is for web development and not to teach coding, but providing examples on implementations and expected outputs can help the reader better understand the concepts being discussed.
 ---
 
 ## Use of AI
@@ -144,7 +145,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+| wiki documentation | Walid Nouicer | ~30 min | 
 |||| 
 |||| 
 |||| 
