@@ -109,8 +109,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: The most difficult part of the project was debugging, which is probably due to the fact I was still learning many of the tools as I was using them to build the modules. Trying to keep track of every change and how every part of the project interacts with other parts can be overwhelming when too many changes are implemented in a short time (the problem I mentioned in the previous section).\
-And just so, the easiest parts were the ones where I already had a background and where the work was contained in a single module, for example building the client was much easier in comparison to the API's implementation. 
+:pencil2: The most difficult part of the project was debugging, which is probably due to the fact I was still learning many tools while I was using them to build the modules. Trying to keep track of every change and how every part of the project interacts with other parts can be overwhelming when too many changes are implemented in a short time (the problem I mentioned in the previous section).\
+And just so, the easiest parts were the ones where I already had some background and where the work was contained in a single module, for example building the client was much easier in comparison to the API's implementation. 
 
 ---
 
@@ -130,8 +130,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: The exercises are a good part of the course and should remain, they provide a good way to learn through experience.\
-But in my opinion, the theoretical parts of the exercises can be confusing sometimes as they dive deep into exposition for too long. I understand this course is for web development and not to teach coding, but providing examples on implementations and expected outputs can help the reader better understand the concepts being discussed.
+:pencil2: The exercises are a great part of the course and should remain, they provide a good way to learn through experience.\
+But in my opinion, the theoretical parts of the exercises can be confusing sometimes as they dive deep into exposition for too long. I understand this course is for web development and not to teach coding, but providing examples on implementations and expected outputs can help the reader to better understand the concepts being discussed.
 
 ---
 
