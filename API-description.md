@@ -167,7 +167,7 @@ A client that uses such APIs is Uber Eats, which offers features for: registrati
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
+| wiki documentation | Walid Nouicer || 
 |||| 
 |||| 
 |||| 
