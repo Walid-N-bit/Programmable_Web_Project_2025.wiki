@@ -132,6 +132,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: The exercises are a good part of the course and should remain, they provide a good way to learn through experience.\
 But in my opinion, the theoretical parts of the exercises can be confusing sometimes as they dive deep into exposition for too long. I understand this course is for web development and not to teach coding, but providing examples on implementations and expected outputs can help the reader better understand the concepts being discussed.
+
 ---
 
 ## Use of AI
