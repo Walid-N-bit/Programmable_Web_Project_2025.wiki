@@ -174,6 +174,6 @@ After Copilot had created the tests, some modifications had to be made to cover 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Data base implementation, wiki documentation | Atte Viertola || 
-| wiki editing | Walid Nouicer || 
+| wiki editing, pupolate.db update | Walid Nouicer || 
 || Abiola Ajibowu || 
 |||| 
