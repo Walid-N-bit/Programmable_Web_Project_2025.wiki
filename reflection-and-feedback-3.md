@@ -44,8 +44,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-:pencil2: *Write the name of the student that wrote this section*
-Ajibowu Abiola
+:pencil2: *Ajibowu Abiola*
 
 ## Future Work
 <details>
@@ -61,13 +60,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-:pencil2: *Write here your text*
-
-To improve the API and client application, I will focus on the following key areas:
+:pencil2: *To improve the API and client application, I will focus on the following key areas:
 
 Testing - By expanding the test suite will, it will ensure reliability and catch regressions early. Also, This will also make future refactoring and feature additions safer and more manageable.
 Usability - Using a documentation with clear usage examples would improve developer experience.
-Error handling - Implementing error handling middleware with clear and consistent error messages will make debugging easier.
+Error handling - Implementing error handling middleware with clear and consistent error messages will make debugging easier.*
 
 ---
 
