@@ -273,7 +273,7 @@ With the exception of populatedb.py which has been re-generated from the older o
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Data base implementation | Atte Viertola || 
-| API implementation (ViewSets, URLs, Serializers, JSONSchemas), tests implementation, wiki documentation | Walid Nouicer || 
+| API implementation (ViewSets, URLs, Serializers, JSONSchemas), tests implementation, wiki documentation | Walid Nouicer | work scattered throughout schedule, several hours in total | 
 || Abiola Ajibowu || 
 |||| 
 
