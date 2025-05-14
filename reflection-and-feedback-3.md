@@ -60,11 +60,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-:pencil2: *To improve the API and client application, I will focus on the following key areas:
+:pencil2: To improve the API and client application, I will focus on the following key areas:
 
-Testing - By expanding the test suite will, it will ensure reliability and catch regressions early. Also, This will also make future refactoring and feature additions safer and more manageable.
-Usability - Using a documentation with clear usage examples would improve developer experience.
-Error handling - Implementing error handling middleware with clear and consistent error messages will make debugging easier.*
+> Testing - By expanding the test suite will, it will ensure reliability and catch regressions early. Also, This will also make future refactoring and feature additions safer and more manageable.
+> Usability - Using a documentation with clear usage examples would improve developer experience.
+> Error handling - Implementing error handling middleware with clear and consistent error messages will make debugging easier.
 
 ---
 
@@ -82,10 +82,7 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-:pencil2: *Write here your text*
-
-
-If I am to retake the course at this moment, I will ensure that I use same framework used in the class as it will give me more opportunities to follow same procedure. Also, I will ensure that I use the standards directly. I realised that most logic needed has been written before, however, the main thing needed is modification and integration for desired purpose.
+:pencil2:  If I am to retake the course at this moment, I will ensure that I use same framework used in the class as it will give me more opportunities to follow same procedure. Also, I will ensure that I use the standards directly. I realised that most logic needed has been written before, however, the main thing needed is modification and integration for desired purpose.
 
 ---
 
