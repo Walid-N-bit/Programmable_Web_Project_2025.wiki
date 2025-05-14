@@ -173,8 +173,7 @@ After Copilot had created the tests, some modifications had to be made to cover 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| Data base implementation, wiki documentation | Atte Viertola || 
+| wiki editing | Walid Nouicer || 
+|| Abiola Ajibowu || 
 |||| 
