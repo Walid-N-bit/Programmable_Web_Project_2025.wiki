@@ -108,7 +108,7 @@ The use cases of the client:
 * View Postings: Users may access available postings on the API.
 * Create/edit gigs: Users may create gigs related to certain postings
 
-![Untitled Diagram](https://github.com/user-attachments/assets/9006ecfc-28dd-45f4-af18-7cc6143264ec)
+![Use Case Diagram](https://github.com/user-attachments/assets/b8d1abc4-c69a-4a1e-a64a-bf7f6664b337)
 
 ---
 
