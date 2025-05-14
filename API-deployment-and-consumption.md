@@ -362,7 +362,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
-|||| 
+| Client implementation, wiki documentation | Walid Nouicer | several hours approx | 
 |||| 
 |||| 
