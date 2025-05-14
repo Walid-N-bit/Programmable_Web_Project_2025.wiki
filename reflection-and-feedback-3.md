@@ -106,11 +106,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
-
-During the project, the main difficulties I encountered were in coming up with comprehensive test cases and ensuring full API coverage. Writing the tests for edge cases was challenging.  However, the challenge helped me improve my attention to detail and learnt the importance clear documentation.
-
-The easiest part of the project was setting up the routes and support with integrating them with the database.
+:pencil2: During the project, the main difficulties I encountered were in coming up with comprehensive test cases and ensuring full API coverage. Writing the tests for edge cases was challenging.  However, the challenge helped me improve my attention to detail and learnt the importance clear documentation.The easiest part of the project was setting up the routes and support with integrating them with the database.
 
 ---
 
@@ -130,9 +126,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The course is a good start to get API design skills. More coding challenges can be added to enhance learning. I like the flexibility allowed for us to use the framework of our choice. The follow up meetings are good. The course platform has too many material that is not easy to track what has not been studied. But overall, the course has been implemented quite good.
 
-The course is a good start to get API design skills. More coding challenges can be added to enhance learning. I like the flexibility allowed for us to use the framework of our choice. The follow up meetings are good. The course platform has too many material that is not easy to track what has not been studied. But overall, the course has been implemented quite good. 
+ 
 
 ---
 
@@ -140,17 +136,16 @@ The course is a good start to get API design skills. More coding challenges can 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: AI was used in code formatting and some of the testing functions to improve coverage. 
 
-AI was used in code formatting and some of the testing functions to improve coverage.
 
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Testing||20 hours| 
-|Documentation||7 hours| 
-|Brainstorming||6 hours| 
+|Testing|20 hours|| 
+|Documentation|7 hours|| 
+|Brainstorming|6 hours|| 
 |||| 
 |||| 
