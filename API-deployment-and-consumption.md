@@ -209,7 +209,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+The auxilary service we implemented is a statistics builder so to speak, it uses the client to get latest information on gigs and postings. It then compiles a JSON to list total completed gigs and total number of postings, as well as completed gigs in the last 24 hours. It also collects numbers individually for users, showing how many gigs or postings a certain user has. The service uses the client to poll for the new data every two minutes and then it builds the necessary statistics. It also runs it's own simple Flask app, so the resulting statistics can be fetched from elsewhere. This service should be done as a containerized service and be made using a message broker such as for example Kafka. Due to time running out, we did not implement it that way.
 
 ---
 
